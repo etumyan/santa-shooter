@@ -1,0 +1,31 @@
+{
+  "enemies": {
+    "witch": { "hp": 3, "speed": 250, "radius": 28, "cookies": 1, "contactDamage": 8 },
+    "perchta": { "hp": 9, "speed": 150, "radius": 32, "cookies": 3, "contactDamage": 10, "amplitude": 95, "frequency": 1.5 },
+    "imp": {
+      "hp": 6, "speed": 300, "radius": 26, "cookies": 2, "contactDamage": 6,
+      "holdXMin": 840, "holdXMax": 1130, "holdTime": 8, "fireInterval": 2.7,
+      "projectileSpeed": 340, "projectileDamage": 5
+    },
+    "troll": {
+      "hp": 2, "speed": 150, "radius": 22, "cookies": 1, "contactDamage": 4,
+      "fireInterval": 3.1, "projectileSpeed": 380, "projectileDamage": 3
+    },
+    "barracks": {
+      "hp": 16, "speed": 0, "radius": 38, "cookies": 5, "contactDamage": 6,
+      "holdTime": 2.6, "garrison": 3, "fireInterval": 3.4, "projectileSpeed": 380, "projectileDamage": 3
+    },
+    "mortar": {
+      "hp": 8, "speed": 0, "radius": 26, "cookies": 4, "contactDamage": 6,
+      "fireInterval": 3.9, "projectileDamage": 8
+    },
+    "watchtower": { "hp": 10, "speed": 0, "radius": 34, "cookies": 4, "contactDamage": 6 }
+  },
+  "bosses": {
+    "krampus": {
+      "hp": 120, "radius": 95, "cookies": 30, "bonus": 100, "phase2At": 0.5,
+      "attackCooldown": 2.4, "phase2Speedup": 0.65,
+      "rodDamage": 6, "rodSpeed": 380, "chainDamage": 13, "contactDamage": 13, "maxImps": 5
+    }
+  }
+}

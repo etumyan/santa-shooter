@@ -1,0 +1,22 @@
+{
+  "snowball": { "cost": 100, "interval": 0.13, "damage": 1, "speed": 1050, "radius": 10, "splash": 0, "upgrades": ["power", "rate", "both"] },
+  "iceball": { "cost": 250, "interval": 0.13, "damage": 1.6, "speed": 1150, "radius": 10, "splash": 0, "fx": "ice", "upgrades": ["rate", "power", "both"] },
+  "candycane": { "cost": 400, "interval": 0.5, "damage": 6, "speed": 300, "accel": 1600, "maxSpeed": 1150, "radius": 14, "splash": 110, "trail": true, "upgrades": ["power", "both", "rate"] },
+  "icicle": { "cost": 550, "interval": 0.9, "damage": 11, "speed": 1700, "radius": 12, "splash": 0, "pierce": -1, "upgrades": ["rate", "both", "power"] },
+  "rednose": { "cost": 700, "pattern": "beam", "interval": 0.08, "damage": 0.4, "speed": 0, "radius": 0, "splash": 0, "width": 10, "ramp": 1.2, "pierce": 1, "upgrades": ["power", "rate", "both"] },
+  "frostbeam": { "cost": 900, "pattern": "beam", "interval": 0.08, "damage": 0.35, "speed": 0, "radius": 0, "splash": 0, "width": 9, "ramp": 1, "pierce": 1, "freeze": 0.3, "icefall": true, "upgrades": ["rate", "both", "power"] },
+  "howitzer": { "cost": 1000, "interval": 1.2, "damage": 12, "speed": 820, "radius": 16, "splash": 170, "angle": -32, "gravity": 900, "spin": 7, "fragments": 8, "fragDamage": 1.5, "fragFrame": "choc_bit", "upgrades": ["rate", "power", "both"] },
+  "ornament": { "cost": 800, "interval": 0.55, "damage": 5, "speed": 820, "radius": 13, "splash": 40, "spin": 5, "fragments": 6, "fragDamage": 1.5, "fragFrame": "glass_shard", "looks": 9, "fx": "glass", "upgrades": ["power", "both", "rate"] },
+  "tesla": { "cost": 1100, "pattern": "chain", "interval": 0.5, "damage": 5, "speed": 0, "radius": 0, "splash": 0, "range": 560, "chains": 4, "upgrades": ["rate", "power", "both"] },
+  "stardust": { "cost": 1200, "pattern": "swarm", "interval": 0.033, "damage": 0.35, "speed": 560, "radius": 9, "splash": 0, "looks": 4, "life": 2.2, "fx": "stardust", "upgrades": ["power", "both", "rate"] },
+  "aurora": { "cost": 2000, "pattern": "beam", "interval": 0.1, "damage": 1.7, "speed": 0, "radius": 0, "splash": 0, "width": 34, "wave": 80, "pierce": -1, "upgrades": ["both", "rate", "power"] },
+  "twelvedays": { "cost": 3000, "frame": "pellet", "interval": 0.22, "damage": 1.4, "speed": 1150, "radius": 9, "splash": 0, "count": 12, "spread": 42, "heat": 14, "cool": 2.2, "upgrades": ["rate", "power", "both"] },
+  "snowbomb": { "cost": 150, "interval": 1.0, "damage": 13, "speed": 160, "gravity": 1300, "radius": 16, "splash": 150, "fx": "snow", "spin": 5, "upgrades": ["power", "rate", "both"] },
+  "present": { "cost": 250, "interval": 1.2, "damage": 20, "speed": 140, "gravity": 1200, "radius": 18, "splash": 170, "spin": 5, "upgrades": ["rate", "both", "power"] },
+  "coaldrop": { "cost": 450, "interval": 1.3, "damage": 8, "speed": 180, "gravity": 1300, "radius": 12, "splash": 80, "count": 5, "upgrades": ["rate", "power", "both"] },
+  "snowroll": { "cost": 600, "pattern": "roll", "interval": 1.8, "damage": 20, "speed": 360, "radius": 58, "splash": 0, "upgrades": ["rate", "both", "power"] },
+  "eggnog": { "cost": 800, "pattern": "pour", "interval": 2.2, "damage": 1.8, "speed": 0, "radius": 0, "splash": 0, "blobs": 52, "upgrades": ["power", "rate", "both"] },
+  "firework": { "cost": 300, "interval": 0.9, "damage": 8, "speed": 260, "accel": 1500, "maxSpeed": 1100, "radius": 13, "splash": 95, "trail": true, "upgrades": ["power", "rate", "both"] },
+  "bauble": { "cost": 750, "interval": 1.1, "damage": 8, "speed": 380, "accel": 900, "maxSpeed": 850, "radius": 14, "splash": 80, "homing": 6, "life": 3, "trail": true, "upgrades": ["rate", "power", "both"] },
+  "romancandle": { "cost": 1200, "interval": 1.6, "damage": 8, "speed": 240, "accel": 1400, "maxSpeed": 1000, "radius": 11, "splash": 60, "count": 4, "spread": 24, "trail": true, "upgrades": ["rate", "both", "power"] }
+}

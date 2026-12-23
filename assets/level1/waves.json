@@ -1,0 +1,31 @@
+{
+ "theme": "alpine",
+ "events": [
+  {"t": 1.5, "enemy": "witch", "formation": "line", "count": 3, "y": 0.35},
+  {"t": 4, "enemy": "witch", "formation": "line", "count": 3, "y": 0.65},
+  {"t": 6.5, "enemy": "troll", "formation": "line", "count": 2},
+  {"t": 8.5, "enemy": "witch", "formation": "v", "count": 3, "y": 0.4},
+  {"t": 11, "enemy": "barracks"},
+  {"t": 13, "enemy": "witch", "formation": "random", "count": 3, "y": 0.5},
+  {"t": 15.5, "enemy": "perchta", "formation": "line", "count": 1, "y": 0.5},
+  {"t": 18, "enemy": "troll", "formation": "line", "count": 3},
+  {"t": 19.5, "enemy": "witch", "formation": "line", "count": 3, "y": 0.25},
+  {"t": 22, "enemy": "perchta", "formation": "column", "count": 2, "y": 0.5},
+  {"t": 24.5, "enemy": "mortar", "cocoa": true},
+  {"t": 26.5, "enemy": "witch", "formation": "v", "count": 3, "y": 0.6},
+  {"t": 29, "enemy": "troll", "formation": "line", "count": 3},
+  {"t": 30, "enemy": "imp", "formation": "line", "count": 1, "y": 0.5},
+  {"t": 33, "enemy": "witch", "formation": "random", "count": 4, "y": 0.5},
+  {"t": 35.5, "enemy": "barracks"},
+  {"t": 36.5, "enemy": "perchta", "formation": "line", "count": 2, "y": 0.4},
+  {"t": 39.5, "enemy": "witch", "formation": "line", "count": 3, "y": 0.3},
+  {"t": 41.5, "enemy": "watchtower"},
+  {"t": 42.5, "enemy": "imp", "formation": "column", "count": 2, "y": 0.5},
+  {"t": 45, "enemy": "troll", "formation": "line", "count": 3},
+  {"t": 47, "enemy": "witch", "formation": "v", "count": 5, "y": 0.5},
+  {"t": 49.5, "enemy": "perchta", "formation": "column", "count": 2, "y": 0.6},
+  {"t": 51.5, "enemy": "mortar"},
+  {"t": 53, "enemy": "witch", "formation": "random", "count": 5, "y": 0.5},
+  {"t": 60, "boss": "krampus"}
+ ]
+}

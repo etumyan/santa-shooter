@@ -1,0 +1,17 @@
+{
+  "enemies": {
+    "yulelad": { "hp": 3, "speed": 280, "radius": 26, "cookies": 1, "contactDamage": 7, "amplitude": 70, "frequency": 1.1 },
+    "yulecat": {
+      "hp": 8, "speed": 260, "radius": 34, "cookies": 3, "contactDamage": 10,
+      "holdXMin": 760, "holdXMax": 1000, "holdTime": 0.9, "projectileSpeed": 720
+    }
+  },
+  "bosses": {
+    "gryla": {
+      "who": "gryla", "shot": "gryla_icicle", "attacks": ["rods", "rain"], "minion": "yulelad",
+      "hp": 190, "radius": 100, "cookies": 40, "bonus": 200, "phase2At": 0.5,
+      "attackCooldown": 1.9, "phase2Speedup": 0.65,
+      "rodDamage": 5, "rodSpeed": 420, "chainDamage": 0, "contactDamage": 11, "maxImps": 6
+    }
+  }
+}
